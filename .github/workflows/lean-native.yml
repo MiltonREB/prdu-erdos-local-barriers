@@ -1,0 +1,32 @@
+name: Lean 4 native certificate benchmark
+on:
+  push:
+    branches: [lean4-colab]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  precompiled:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [N80P1, N88P5, N88P4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install exact Lean version
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and test
+        env:
+          CASE: ${{ matrix.case }}
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          cd lean
+          lean --version
+          lake build NegativeControls
+          python3 generate.py --data ../data --out Case.lean --case "$CASE"
+          /usr/bin/time -v lake build Case
