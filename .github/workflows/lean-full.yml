@@ -1,0 +1,81 @@
+name: Lean full N88 P2 closure
+on:
+  push:
+    branches: [lean4-full]
+    paths: ['.github/workflows/lean-full.yml', 'lean/**']
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ['00','01','02','03','04','05','06','07','08','09','10','11','12','13','14','15']
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Prove one shard against the full fixed set
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          cd lean
+          lean --version
+          python3 generate_shards.py --data ../data --case N88P2 --parts 16
+          /usr/bin/time -v lake build "Shard${SHARD}" 2>&1 | tee "Shard${SHARD}.log"
+          grep -E "SHARD ${SHARD}/16 ROWS=[0-9]+: PASS" "Shard${SHARD}.log"
+          if grep -E 'sorryAx|declaration uses .sorry.' "Shard${SHARD}.log"; then exit 1; fi
+          mkdir -p ../shard-artifact
+          cp .lake/build/lib/lean/"Shard${SHARD}.olean" ../shard-artifact/
+          cp "Shard${SHARD}.log" ../shard-artifact/
+          cd ../shard-artifact
+          sha256sum "Shard${SHARD}.olean" "Shard${SHARD}.log" > "Shard${SHARD}.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: closure-shard-${{ matrix.shard }}
+          path: shard-artifact/
+          if-no-files-found: error
+          retention-days: 30
+  aggregate:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closure-shard-*
+          merge-multiple: true
+          path: shard-artifacts
+      - name: Import every shard and prove the full lower barrier
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          cd shard-artifacts
+          for i in $(seq -w 0 15); do
+            sha256sum -c "Shard${i}.sha256"
+          done
+          cd ../lean
+          python3 generate_shards.py --data ../data --case N88P2 --parts 16
+          lake build LargeData
+          cp ../shard-artifacts/Shard*.olean .lake/build/lib/lean/
+          /usr/bin/time -v lake env lean -o Aggregate.olean Aggregate.lean 2>&1 | tee Aggregate.log
+          grep -F 'ALL SHARDS ASSEMBLED; N88P2 LOWER BARRIER >= 11: PASS' Aggregate.log
+          if grep -E 'sorryAx|declaration uses .sorry.' Aggregate.log; then exit 1; fi
+          mkdir -p ../aggregate-artifact
+          cp Aggregate.olean Aggregate.log Aggregate.lean ../aggregate-artifact/
+          cd ../aggregate-artifact
+          sha256sum Aggregate.* > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: closure-N88P2-complete
+          path: aggregate-artifact/
+          if-no-files-found: error
+          retention-days: 30
