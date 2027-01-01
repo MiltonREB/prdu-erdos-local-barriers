@@ -1,0 +1,28 @@
+name: Lean 4 barrier certificates (development)
+on:
+  push:
+    branches: [lean4-certification]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core-and-path:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up pinned Lean
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check original manifest
+        run: sha256sum -c SHA256SUMS
+      - name: Core soundness and concrete path
+        run: |
+          set -euo pipefail
+          lean --version
+          cd lean
+          export LEAN_PATH="$PWD"
+          lean -o BarrierCore.olean BarrierCore.lean
+          python3 generate.py --data ../data --out Path.lean --case Path
+          lean Path.lean
