@@ -38,7 +38,7 @@ python3 generate.py --data ../data --out Case.lean --case N88P4
 lake build Case
 ```
 
-Repeat the final two commands with `N80P1` or `N88P5`. A fourth case `N88P2` is substantially more costly and is NOT yet a completed Lean certificate. A sharded pilot is underway on branch `lean4-shards`: [run 53136853046](https://github.com/MiltonREB/prdu-erdos-local-barriers/actions/runs/53136853046). A pilot covering only 128 rows cannot establish the full closure.
+Repeat the final two commands with `N80P1` or `N88P5`. A fourth case `N88P2` is substantially more costly and is NOT yet a completed Lean certificate. Sharded verification was tested successfully on branch `lean4-shards`: [run 53136853046](https://github.com/MiltonREB/prdu-erdos-local-barriers/actions/runs/53136853046). N80P1 was proved again by composing all four shards. For N88P2, the complete 170,307-word list was loaded and a 128-row pilot passed in 34.22 seconds, including build overhead. The pilot cannot establish full closure. The complete 16-shard workflow has now been launched on branch `lean4-full`, [run 53137019523](https://github.com/MiltonREB/prdu-erdos-local-barriers/actions/runs/53137019523); its aggregate theorem is still pending.
 
 [Colab notebook (native Lake)](https://colab.research.google.com/github/MiltonREB/prdu-erdos-local-barriers/blob/lean4-notebook/lean/PRDU_MO_B_Lean4.ipynb).
 
