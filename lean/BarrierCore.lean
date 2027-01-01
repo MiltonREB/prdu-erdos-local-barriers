@@ -201,7 +201,7 @@ theorem closure_sound {L T c p S}
   unfold closureOK at h
   have hr := (List.all_eq_true.mp h) x hx
   unfold rowOK at hr
-  have hparts := Bool.and_eq_true.mp hr
+  have hparts := Bool.and_eq_true_iff.mp hr
   have hscore := of_decide_eq_true hparts.1
   constructor
   · exact hscore.2.1
@@ -231,7 +231,7 @@ theorem path_sound {L T c x ms} (h : pathOK L T c x ms = true) :
     exact Reach.refl (of_decide_eq_true h).2
   | cons a ms ih =>
     obtain ⟨i,j⟩ := a
-    have hh := Bool.and_eq_true.mp h
+    have hh := Bool.and_eq_true_iff.mp h
     have hv := of_decide_eq_true hh.1
     exact Reach.cons hv.2.1 ⟨i,j,hv.2.2.1,hv.2.2.2,rfl⟩ (ih hh.2)
 
