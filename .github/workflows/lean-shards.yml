@@ -1,0 +1,38 @@
+name: Lean sharded closure pilot
+on:
+  push:
+    branches: [lean4-shards]
+    paths:
+      - 'lean/**'
+      - '.github/workflows/lean-shards.yml'
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [N80P1, N88P2]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check sharded proof
+        env:
+          CASE: ${{ matrix.case }}
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          cd lean
+          lean --version
+          if [ "$CASE" = N80P1 ]; then
+            python3 generate_shards.py --data ../data --case N80P1 --parts 4
+            /usr/bin/time -v lake build Aggregate 2>&1 | tee proof.log
+            grep -F 'ALL SHARDS ASSEMBLED; N80P1 LOWER BARRIER >= 10: PASS' proof.log
+          else
+            python3 generate_shards.py --data ../data --case N88P2 --parts 16 --pilot 128
+            /usr/bin/time -v lake build Pilot 2>&1 | tee proof.log
+            grep -F 'PILOT N88P2: 128/170307 ROWS CHECKED; NOT FULL CLOSURE' proof.log
+          fi
+          if grep -E 'sorryAx|declaration uses .sorry.' proof.log; then exit 1; fi
