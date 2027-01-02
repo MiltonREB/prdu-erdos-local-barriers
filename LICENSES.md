@@ -4,7 +4,7 @@ Author and rights holder (author-owned material): Milton Roberto Escobar Brunaud
 
 The author-owned article (manuscript.pdf, manuscript.tex, manuscript.md), certificate data, and documentation and evidence data are licensed under CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode). Credit the author, cite the version-specific publication, link the license, and indicate changes.
 
-The MIT license below applies only to author-owned verification code (`verify.py`, `verify_closure.cpp`, `verify_negative.py`). Third-party material and its terms remain unchanged. The private search/discovery engine is not included.
+The MIT license below applies only to author-owned verification code (`verify.py`, `verify_closure.cpp`, `verify_negative.py` and the author-owned verification sources in `lean/`). Third-party material and its terms remain unchanged. The private search/discovery engine is not included.
 
 MIT License
 

@@ -1,0 +1,319 @@
+[
+  {
+    "id": 164546079441,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:27.6987498Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:27.6989283Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:27.6990933Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:28.7998296Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:28.7999636Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:34.2059733Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:44:43.8599923Z info: ././././Shard05.lean:8:0: 'LocalBarrier.shard05_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:44:43.8601070Z info: ././././Shard05.lean:9:0: \"SHARD 05/16 ROWS=10645: PASS\"",
+      "2027-01-01T12:44:43.8834666Z info: ././././Shard05.lean:9:0: \"SHARD 05/16 ROWS=10645: PASS\""
+    ]
+  },
+  {
+    "id": 164546079685,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:45:50.3046972Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:50.3048012Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:50.3048856Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:51.1055138Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:51.1055630Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:54.7091717Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:02:11.4218705Z info: ././././Shard15.lean:8:0: 'LocalBarrier.shard15_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:02:11.4219229Z info: ././././Shard15.lean:9:0: \"SHARD 15/16 ROWS=10645: PASS\"",
+      "2027-01-01T13:02:11.4471300Z info: ././././Shard15.lean:9:0: \"SHARD 15/16 ROWS=10645: PASS\""
+    ]
+  },
+  {
+    "id": 164546079690,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:37:40.2279828Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:37:40.2280582Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:37:40.2281291Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:37:41.1289654Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:37:41.1290318Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:37:44.9326041Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:55:18.2296798Z info: ././././Shard09.lean:8:0: 'LocalBarrier.shard09_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:55:18.2297416Z info: ././././Shard09.lean:9:0: \"SHARD 09/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:55:18.2605684Z info: ././././Shard09.lean:9:0: \"SHARD 09/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079694,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:27.1548907Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:27.1562025Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:27.1563073Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:28.3560968Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:28.3563026Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:33.8587635Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:44:54.5163758Z info: ././././Shard00.lean:8:0: 'LocalBarrier.shard00_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:44:54.5164724Z info: ././././Shard00.lean:9:0: \"SHARD 00/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:44:54.5398462Z info: ././././Shard00.lean:9:0: \"SHARD 00/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079732,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:28.1579989Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:28.1581921Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:28.1583573Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:29.3593279Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:29.3594761Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:34.7629803Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:44:45.0811465Z info: ././././Shard03.lean:8:0: 'LocalBarrier.shard03_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:44:45.0812604Z info: ././././Shard03.lean:9:0: \"SHARD 03/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:44:45.1095549Z info: ././././Shard03.lean:9:0: \"SHARD 03/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079738,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:39.4017172Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:39.4018373Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:39.4019356Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:40.3015637Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:40.3016601Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:44.4056818Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:38:36.0270894Z info: ././././Shard07.lean:8:0: 'LocalBarrier.shard07_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:38:36.0271902Z info: ././././Shard07.lean:9:0: \"SHARD 07/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:38:36.0408950Z info: ././././Shard07.lean:9:0: \"SHARD 07/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079743,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:45:13.9176794Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:13.9177667Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:13.9178472Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:15.0191856Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:15.0192710Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:20.5251678Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:14:46.8917628Z info: ././././Shard14.lean:8:0: 'LocalBarrier.shard14_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:14:46.8919247Z info: ././././Shard14.lean:9:0: \"SHARD 14/16 ROWS=10644: PASS\"",
+      "2027-01-01T13:14:46.9044581Z info: ././././Shard14.lean:9:0: \"SHARD 14/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079745,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:28.4168713Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:28.4169733Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:28.4170529Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:29.3178496Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:29.3179126Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:33.8226102Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:37:41.9540598Z info: ././././Shard02.lean:8:0: 'LocalBarrier.shard02_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:37:41.9541637Z info: ././././Shard02.lean:9:0: \"SHARD 02/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:37:41.9787432Z info: ././././Shard02.lean:9:0: \"SHARD 02/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079747,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:29.0827938Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:29.0828927Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:29.0829904Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:30.0840975Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:30.0841548Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:34.4895479Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:37:25.6191695Z info: ././././Shard06.lean:8:0: 'LocalBarrier.shard06_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:37:25.6192231Z info: ././././Shard06.lean:9:0: \"SHARD 06/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:37:25.6386188Z info: ././././Shard06.lean:9:0: \"SHARD 06/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079764,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:32:10.8269358Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:32:10.8270283Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:32:10.8271067Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:32:11.6277639Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:32:11.6278241Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:32:15.9325114Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:54:38.7612969Z info: ././././Shard08.lean:8:0: 'LocalBarrier.shard08_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:54:38.7613948Z info: ././././Shard08.lean:9:0: \"SHARD 08/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:54:38.7752562Z info: ././././Shard08.lean:9:0: \"SHARD 08/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079775,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:45:02.1231252Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:02.5239723Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:02.5240617Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:03.1250409Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:03.1251376Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:08.7303140Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:14:39.3211423Z info: ././././Shard12.lean:8:0: 'LocalBarrier.shard12_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:14:39.3215651Z info: ././././Shard12.lean:9:0: \"SHARD 12/16 ROWS=10644: PASS\"",
+      "2027-01-01T13:14:39.3334195Z info: ././././Shard12.lean:9:0: \"SHARD 12/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079776,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:38:53.4186015Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:53.4187385Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:38:53.4188795Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:54.4200196Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:38:54.4201334Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:59.8251129Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:07:33.4899270Z info: ././././Shard11.lean:8:0: 'LocalBarrier.shard11_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:07:33.4900365Z info: ././././Shard11.lean:9:0: \"SHARD 11/16 ROWS=10644: PASS\"",
+      "2027-01-01T13:07:33.5038881Z info: ././././Shard11.lean:9:0: \"SHARD 11/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079780,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:30.0345120Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:30.5349490Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:30.5350872Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:31.2358640Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:31.2360221Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:36.8406284Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:45:34.0227886Z info: ././././Shard01.lean:8:0: 'LocalBarrier.shard01_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:45:34.0229520Z info: ././././Shard01.lean:9:0: \"SHARD 01/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:45:34.0480493Z info: ././././Shard01.lean:9:0: \"SHARD 01/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079784,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:15:27.3178064Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:27.3178815Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:27.3179525Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:28.2201838Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:15:28.2203974Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:15:31.9212932Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T12:31:45.9032134Z info: ././././Shard04.lean:8:0: 'LocalBarrier.shard04_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:31:45.9032717Z info: ././././Shard04.lean:9:0: \"SHARD 04/16 ROWS=10644: PASS\"",
+      "2027-01-01T12:31:45.9214302Z info: ././././Shard04.lean:9:0: \"SHARD 04/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079818,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:45:00.6032175Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:00.6033208Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:00.6034073Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:01.6044177Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:45:01.6045416Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:45:06.0091514Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:08:19.6513454Z info: ././././Shard13.lean:8:0: 'LocalBarrier.shard13_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:08:19.6514080Z info: ././././Shard13.lean:9:0: \"SHARD 13/16 ROWS=10644: PASS\"",
+      "2027-01-01T13:08:19.6659063Z info: ././././Shard13.lean:9:0: \"SHARD 13/16 ROWS=10644: PASS\""
+    ]
+  },
+  {
+    "id": 164546079935,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T12:38:09.9187283Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:09.9188133Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:38:09.9189444Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:10.8197994Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:38:10.8199227Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:38:15.0239116Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:00:50.1777074Z info: ././././Shard10.lean:8:0: 'LocalBarrier.shard10_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:00:50.1777698Z info: ././././Shard10.lean:9:0: \"SHARD 10/16 ROWS=10645: PASS\"",
+      "2027-01-01T13:00:50.1909920Z info: ././././Shard10.lean:9:0: \"SHARD 10/16 ROWS=10645: PASS\""
+    ]
+  },
+  {
+    "id": 164566676357,
+    "run": 53137019523,
+    "lines": [
+      "2027-01-01T13:15:07.0603288Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T13:15:07.0632217Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T13:15:07.0634468Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T13:15:08.2575757Z info: ././././ShardedCore.lean:38:0: 'LocalBarrier.rows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T13:15:08.2577488Z info: ././././ShardedCore.lean:39:0: 'LocalBarrier.closed_of_shards' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T13:15:13.7655391Z info: ././././LargeData.lean:366:0: \"DATA N88P2 170307 WORDS: PASS\"",
+      "2027-01-01T13:15:14.5956995Z 'LocalBarrier.full_lower_barrier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T13:15:14.5958275Z \"ALL SHARDS ASSEMBLED; N88P2 LOWER BARRIER >= 11: PASS\"",
+      "2027-01-01T13:15:14.6433587Z \"ALL SHARDS ASSEMBLED; N88P2 LOWER BARRIER >= 11: PASS\""
+    ]
+  },
+  {
+    "id": 164543699478,
+    "run": 53136267773,
+    "lines": [
+      "2027-01-01T12:08:29.1447172Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:29.1448436Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:08:29.1449563Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:30.3460888Z info: ././././NegativeControls.lean:18:0: 'LocalBarrier.omitted_neighbor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:30.3462648Z info: ././././NegativeControls.lean:19:0: 'LocalBarrier.unbalanced_word_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:30.3464712Z info: ././././NegativeControls.lean:20:0: 'LocalBarrier.illegal_swap_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:30.3466367Z info: ././././NegativeControls.lean:21:0: 'LocalBarrier.valid_swap_accepted' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:30.3467866Z info: ././././NegativeControls.lean:22:0: 'LocalBarrier.false_floor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:30.3468987Z info: ././././NegativeControls.lean:23:0: \"LEAN NEGATIVE AND POSITIVE CONTROLS: 5/5 PASS\"",
+      "2027-01-01T12:08:30.7820535Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:30.7822073Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:08:30.7823353Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:50.5018183Z info: ././././Case.lean:178:0: 'LocalBarrier.lower_barrier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:50.5019076Z info: ././././Case.lean:179:0: \"CLOSED SET AND LOWER BARRIER: N80P1 >= 10 PASS\""
+    ]
+  },
+  {
+    "id": 164543699481,
+    "run": 53136267773,
+    "lines": [
+      "2027-01-01T12:08:39.3812773Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:39.3813469Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:08:39.3814053Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:40.2823204Z info: ././././NegativeControls.lean:18:0: 'LocalBarrier.omitted_neighbor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:40.2824260Z info: ././././NegativeControls.lean:19:0: 'LocalBarrier.unbalanced_word_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:40.2825382Z info: ././././NegativeControls.lean:20:0: 'LocalBarrier.illegal_swap_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:40.2826807Z info: ././././NegativeControls.lean:21:0: 'LocalBarrier.valid_swap_accepted' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:40.2827844Z info: ././././NegativeControls.lean:22:0: 'LocalBarrier.false_floor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:40.2828722Z info: ././././NegativeControls.lean:23:0: \"LEAN NEGATIVE AND POSITIVE CONTROLS: 5/5 PASS\"",
+      "2027-01-01T12:08:40.5973991Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:40.5974790Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:09:17.1288322Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:09:17.1293051Z info: ././././Case.lean:280:0: 'LocalBarrier.lower_barrier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:09:17.1293816Z info: ././././Case.lean:281:0: \"CLOSED SET AND LOWER BARRIER: N88P5 >= 14 PASS\""
+    ]
+  },
+  {
+    "id": 164543699184,
+    "run": 53136267773,
+    "lines": [
+      "2027-01-01T12:08:26.9119729Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:26.9120517Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:08:26.9121120Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:27.8130030Z info: ././././NegativeControls.lean:18:0: 'LocalBarrier.omitted_neighbor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:27.8130932Z info: ././././NegativeControls.lean:19:0: 'LocalBarrier.unbalanced_word_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:27.8132469Z info: ././././NegativeControls.lean:20:0: 'LocalBarrier.illegal_swap_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:27.8133652Z info: ././././NegativeControls.lean:21:0: 'LocalBarrier.valid_swap_accepted' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:27.8134543Z info: ././././NegativeControls.lean:22:0: 'LocalBarrier.false_floor_rejected' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:08:27.8135266Z info: ././././NegativeControls.lean:23:0: \"LEAN NEGATIVE AND POSITIVE CONTROLS: 5/5 PASS\"",
+      "2027-01-01T12:08:28.1802065Z info: ././././BarrierCore.lean:238:0: 'LocalBarrier.exact_from_bounds' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:08:28.1802541Z info: ././././BarrierCore.lean:239:0: 'LocalBarrier.closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2027-01-01T12:08:28.1802942Z info: ././././BarrierCore.lean:240:0: 'LocalBarrier.path_sound' depends on axioms: [propext, Quot.sound]",
+      "2027-01-01T12:10:49.2119640Z info: ././././Case.lean:1402:0: 'LocalBarrier.lower_barrier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:10:49.2120324Z info: ././././Case.lean:1403:0: \"CLOSED SET AND LOWER BARRIER: N88P4 >= 14 PASS\"",
+      "2027-01-01T12:10:49.2120895Z info: ././././Case.lean:2268:0: 'LocalBarrier.N88_P4_exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "2027-01-01T12:10:49.2121413Z info: ././././Case.lean:2269:0: \"N88 P4 EXACT BARRIER = 14 PASS\""
+    ]
+  }
+]

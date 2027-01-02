@@ -5,7 +5,7 @@ authors:
   - family-names: Escobar Brunaud
     given-names: Milton Roberto
     orcid: "https://orcid.org/0009-0005-5155-5035"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2027-01-01
 repository-code: "https://github.com/MiltonREB/prdu-erdos-local-barriers"
 keywords:
